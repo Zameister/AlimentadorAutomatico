@@ -1,5 +1,3 @@
-# AlimentadorAutomatico
-
 # Alimentador Automático de Pets
 
 ## Descrição
@@ -8,7 +6,7 @@ Sistema embarcado desenvolvido com microcontrolador MSP430, projetado para dispe
 ## Arquitetura de Hardware
 - **Microcontrolador**: MSP430
 - **Componentes Principais**:
-  - MMicro servo motor para dispensação precisa
+  - Micro servo motor para dispensação precisa
   - Módulo RTC (Real-Time Clock) para agendamento
   - Display LCD
 
